@@ -25,4 +25,4 @@ And finally, and optionally, let’s configure Docker to start when the server b
 chkconfig docker on
 ```
 
-Docker is now installed.
+**Docker is now installed.**
