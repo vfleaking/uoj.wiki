@@ -1,5 +1,6 @@
 Source is From [how to install docker on centos 6](https://www.liquidweb.com/kb/how-to-install-docker-on-centos-6/)    
-In official document, docker need 
+In official document, docker need linux kernel up to 3.10.x    
+So we use this way to install docker on centos
 # Add the EPEL Repository    
 Docker is part of Extra Packages for Enterprise Linux (EPEL), which is a community repository of non-standard packages for the RHEL distribution. First, we’ll install the EPEL repository:
 ```
@@ -23,3 +24,5 @@ And finally, and optionally, let’s configure Docker to start when the server b
 ```
 chkconfig docker on
 ```
+
+Docker is now installed.
